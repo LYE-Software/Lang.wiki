@@ -77,29 +77,29 @@ As stated above, only French is preloaded currently. Simply select the tense you
 
 
 
-#What ways can I study them?
+# What ways can I study them?
 
 Lang currently features a "write" mode and a "flashcard" mode. 
 
-##Write
+## Write
 
 Lang's main feature is allowing the user to study any verb by getting a prompt and conjugating the verb there. This can be done with Single and Multi verbs.
 
-##Flashcard
+## Flashcard
 
 Lang also features a flashcard mode for when you are not ready to give the answer with no hints. You can upload any verbs, Multi or Single, to the flashcard system. 
 
 
-#What is the difference between single and multi verbs?
+# What is the difference between single and multi verbs?
 
-##Single conjugation verbs have a single stem or one way to conjugate it. 
+## Single conjugation verbs have a single stem or one way to conjugate it. 
 
 These verbs typically appear in the passe composee and the conditionnel.
 Some examples of this are: être in the passe composee: [j'ai été, tu as été]. it only has the 1: helping verb (avoir) which does not change, and 2: the past participle (été) which also does not change.
 
 Another example is faire in the conditional: je FERais, tu FERais, il FERait, nous FERions. the stem fer is all you have to remember, as the endings are constant.
 
-##Multi conjugation verbs have a different conjugation for each pronoun. 
+## Multi conjugation verbs have a different conjugation for each pronoun. 
 
 These verbs are typically in the present tense.
 For example, the verb aller in the present tense: je vais, tu vas, il va, nous allons, vous allez, ils allent. it has a different conjugation for each pronoun.

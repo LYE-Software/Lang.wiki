@@ -1,0 +1,12 @@
+
+# What ways can I study them?
+
+Lang currently features a "write" mode and a "flashcard" mode. 
+
+## Write
+
+Lang's main feature is allowing the user to study any verb by getting a prompt and conjugating the verb there. This can be done with Single and Multi verbs.
+
+## Flashcard
+
+Lang also features a flashcard mode for when you are not ready to give the answer with no hints. You can upload any verbs, Multi or Single, to the flashcard system. 

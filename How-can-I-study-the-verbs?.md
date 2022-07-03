@@ -1,5 +1,5 @@
 
-# What ways can I study them?
+# What ways can I study my material?
 
 Lang currently features a "write" mode and a "flashcard" mode. 
 

@@ -1,14 +1,14 @@
-Welcome to the Lang wiki!
+# Welcome to the Lang wiki!
 
 This will serve as documentation to explain all the major features of Lang. 
 
 Lang is an open-source language study website focused on the conjugation of verbs. 
 
-Lang is a project that i made to be an alternative to programs like Memrise and Quizlet. with a simple and customizable user interface and focus on verbs, it is good for studying. 
+Lang is a project that i made to be an alternative to programs like Memrise, Quizlet, and Conjugemos. with a simple and customizable user interface and focus on verbs, it is good for studying. 
 
-Lang is completely **free** and features **no ads**. 
+### Lang is completely **free** and features **no ads**. 
 
-Here are some frequently asked questions:
+## Here are some frequently asked questions:
 
 [What can I study on Lang?](https://github.com/nwvbug/Lang/wiki/What-can-I-study%3F)
 

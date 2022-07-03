@@ -1,5 +1,5 @@
 
-## Random vs. Linear
+### Random vs. Linear
 
 ## You can decide between Random or Linear question choices.
 

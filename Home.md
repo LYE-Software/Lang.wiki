@@ -104,3 +104,18 @@ Another example is faire in the conditional: je FERais, tu FERais, il FERait, no
 These verbs are typically in the present tense.
 For example, the verb aller in the present tense: je vais, tu vas, il va, nous allons, vous allez, ils allent. it has a different conjugation for each pronoun.
 
+
+# How does the question choosing work?
+
+Random vs. Linear
+
+## You can decide between Random or Linear question choices.
+
+### Random
+
+When the computer chooses the question randomly, it will read the entire custom file and select a question at random. For some, this is not ideal as it can cause the same question to be asked back to back. 
+
+### Linear
+
+When the computer chooses the question in order, it will read the entire custom file from top to bottom asking the questions in the order they appear, and starting over once it reaches the end. For some, this is not ideal as it can be harder to memorize when the questions are asked in the same order.
+

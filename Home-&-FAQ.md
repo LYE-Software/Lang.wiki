@@ -20,4 +20,4 @@ Lang is a project that i made to be an alternative to programs like Memrise, Qui
 
 
 
-<img src="circular lang icon.png" width="135" height="135"> <img src="nwvbugpurple.png" width="135" height="135">
+<img src="circular lang icon.png" width="135" height="135"> <img src="https://github.com/nwvbug/Lang/blob/main/nwvbugpurple.png" width="135" height="135">

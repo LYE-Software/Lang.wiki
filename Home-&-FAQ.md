@@ -17,3 +17,7 @@ Lang is a project that i made to be an alternative to programs like Memrise, Qui
 [What is a Single Verb, and how is it different from a Multi Verb?](https://github.com/nwvbug/Lang/wiki/Single-Verbs-vs.-Multi-Verbs)
 
 [Are the questions random? How does the computer pick which question to use?](https://github.com/nwvbug/Lang/wiki/How-does-the-computer-choose-the-question,-and-how-can-I-customize-it%3F)
+
+
+
+<img src="circular lang icon.png" width="135" height="135"> <img src="nwvbugpurple.png" width="135" height="135">

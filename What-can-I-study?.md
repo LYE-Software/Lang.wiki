@@ -63,3 +63,4 @@ Click Upload and begin studying!
 As stated above, only French is preloaded currently. Simply select the tense you want to review and begin studying. You can see a list of included verbs [here](https://www.nwvbug.com/showVerbList.html). 
 
 
+<img src="https://github.com/nwvbug/Lang/blob/main/circular%20lang%20icon.png" width="135" height="135"> <img src="https://github.com/nwvbug/Lang/blob/main/nwvbugpurple.png" width="135" height="135">

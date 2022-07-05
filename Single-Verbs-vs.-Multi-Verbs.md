@@ -13,3 +13,4 @@ Another example is faire in the conditional: je FERais, tu FERais, il FERait, no
 These verbs are typically in the present tense.
 For example, the verb aller in the present tense: je vais, tu vas, il va, nous allons, vous allez, ils allent. it has a different conjugation for each pronoun.
 
+<img src="https://github.com/nwvbug/Lang/blob/main/circular%20lang%20icon.png" width="135" height="135"> <img src="https://github.com/nwvbug/Lang/blob/main/nwvbugpurple.png" width="135" height="135">
